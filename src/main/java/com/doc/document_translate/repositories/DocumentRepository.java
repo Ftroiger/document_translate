@@ -1,7 +1,11 @@
 package com.doc.document_translate.repositories;
 
-import org.springframework.stereotype.Service;
+import com.doc.document_translate.entities.Document;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-@Service
-public interface DocumentService {
+import java.util.UUID;
+
+@Repository
+public interface DocumentRepository extends JpaRepository<Document, UUID> {
 }
